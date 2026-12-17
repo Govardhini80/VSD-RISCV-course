@@ -32,68 +32,68 @@
 ## 1️⃣ From Apps to Hardware & RISC-V Overview (`pic1.png` – `pic11.png`)
 
 ### 📌 Overview & Architecture vs. Implementation
-![RISC-V Architecture vs Implementation](Images/pic1.png)
+![RISC-V Architecture vs Implementation](images/pic1.png)
 
-![Apps to Hardware Layers](Images/pic2.png)
+![Apps to Hardware Layers](images/pic2.png)
 
 ### 📌 Software Stack, Compiler & Hardware Flow
-![System Software and Compiler Flow](Images/pic3.png)
+![System Software and Compiler Flow](images/pic3.png)
 
-![C Function to RISC-V Assembly and Layout](Images/pic5.png)
+![C Function to RISC-V Assembly and Layout](images/pic5.png)
 
 ### 📌 ISA Extensions, ABI & Stack / Memory Basics
-![RISC-V Extensions and ABI Overview](Images/pic6.png)
+![RISC-V Extensions and ABI Overview](images/pic6.png)
 
 ### 📌 64-Bit Word, Doubleword & Bit-Field Layout
-![64-Bit Binary Word and Doubleword Layout](Images/pic7.png)
+![64-Bit Binary Word and Doubleword Layout](images/pic7.png)
 
-![Byte, Word, and Doubleword Sizes](Images/pic8.png)
+![Byte, Word, and Doubleword Sizes](images/pic8.png)
 
 ### 📌 Unsigned & Signed (Two's Complement) Representation
-![Unsigned Doubleword Range](Images/pic9.png)
+![Unsigned Doubleword Range](images/pic9.png)
 
-![Two's Complement Conversion Example](Images/pic10.png)
+![Two's Complement Conversion Example](images/pic10.png)
 
-![Signed MSB and Two's Complement Breakdown](Images/pic11.png)
+![Signed MSB and Two's Complement Breakdown](images/pic11.png)
 
 ---
 
 ## 2️⃣ C Program, Assembly & Spike Simulation Labs
 
 ### 💻 C Program (`sum1ton`) & Assembly View
-![C Program for Sum 1 to N](Images/c_prog_for_sum1ton.png)
+![C Program for Sum 1 to N](images/c_prog_for_sum1ton.png)
 
-![C Program for Sum 1 to N Output](Images/c_prog_for_sum1ton_result.png)
+![C Program for Sum 1 to N Output](images/c_prog_for_sum1ton_result.png)
 
-![C Program and Assembly Language](Images/c_program_assembly_lan.png)
+![C Program and Assembly Language](images/c_program_assembly_lan.png)
 
-![Screenshot of Assembly Language of C Program](Images/ss_of_assembly_lan_of_c_prog.png)
+![Screenshot of Assembly Language of C Program](images/ss_of_assembly_lan_of_c_prog.png)
 
 ### ⚙️ Instructions, `main` Section & Optimization (`-Ofast`)
-![ADDI Instruction](Images/addi_instruction.png)
+![ADDI Instruction](images/addi_instruction.png)
 
-![Main Section](Images/main_section.png)
+![Main Section](images/main_section.png)
 
-![Assembly Code for Debugging](Images/assembly_code_for_debugging.png)
+![Assembly Code for Debugging](images/assembly_code_for_debugging.png)
 
-![Ofast Assembly Optimization](Images/ofast_assembly.png)
+![Ofast Assembly Optimization](images/ofast_assembly.png)
 
 ### 🖥️ Spike Simulation
-![Spike Simulation](Images/spike.png)
+![Spike Simulation](images/spike.png)
 
 ---
 
 ## 3️⃣ Signed & Unsigned Number System Labs
 
 ### ➕ Signed Highest & Two's Complement Multiplication
-![Signed Highest](Images/signed_highest.png)
+![Signed Highest](images/signed_highest.png)
 
-![Unsigned Highest Mul -1](Images/unsignedhigest_mul_-1.png)
+![Unsigned Highest Mul -1](images/unsignedhigest_mul_-1.png)
 
 ### 🔢 Unsigned Highest & Powers of 2 (`2^10`)
-![Unsigned Highest 2 Pow 10](Images/unsignedHighest2pow10.png)
+![Unsigned Highest 2 Pow 10](images/unsignedHighest2pow10.png)
 
-![Spike Unsigned Highest](Images/spike_unsignedhighest.png)
+![Spike Unsigned Highest](images/spike_unsignedhighest.png)
 
 ---
 
